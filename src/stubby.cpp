@@ -1,7 +1,8 @@
 #include <stubby.hpp>
+#include <string>
 
 void stubby::clearDisplay() {
-    gfx->fillScreen(BLACK);
+    gfx->fillScreen(0x0000);
 }
 
 void stubby::setTextColor(int16_t c){
